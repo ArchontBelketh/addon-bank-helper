@@ -1,0 +1,12 @@
+﻿## Interface: 120001
+## Title: BankHelper
+## Notes: Groups character bank items by expansion and lets you pull them into your bags.
+## Author: Vein
+## Version: 0.1.0
+## IconTexture: Interface\Icons\INV_Misc_Bag_10_Blue
+## SavedVariables: BankHelperDB
+
+Localization.enUS.lua
+Localization.ruRU.lua
+BankHelper.lua
+BankHelper_Options.lua
